@@ -4,6 +4,7 @@
 <style>
 *{box-sizing:border-box}body{margin:0;background:#091424;color:#edf3ff;font:16px/1.65 system-ui,sans-serif;word-break:keep-all}main,nav,footer{width:min(1100px,90%);margin:auto}nav,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:16px}nav,footer{padding:24px 0;font-size:14px;border-bottom:1px solid #304056}nav b{margin-right:auto}a,button{color:inherit;text-decoration:none}button{background:none;border:1px solid #607591;border-radius:24px;padding:7px 14px;cursor:pointer}a:hover,button:hover,small,output{color:#ffbf8a}header,section{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:5%;padding:66px 0;border-bottom:1px solid #304056}small{letter-spacing:.16em;font:12px monospace}h1,h2{font:normal clamp(42px,4vw,60px)/1.1 Georgia,serif;margin:20px 0;letter-spacing:-.035em}h1{font-size:clamp(56px,7vw,100px)}p,footer,figcaption{color:#b3c4db}p{max-width:49ch}header a{display:inline-block;border-bottom:1px solid #ffbf8a;margin-top:18px;padding-bottom:5px}canvas,svg,input{width:100%;display:block}figure{margin:0;min-width:0}figcaption{font-size:13px;text-align:center}article{padding:24px 0;border-top:1px solid #304056}article p{margin:6px 0 0}article b{color:#ffbf8a;margin-right:15px;font:14px monospace}input{accent-color:#ffbf8a;margin:20px 0}svg{font:15px system-ui;fill:#b3c4db}footer{border:0;margin-bottom:24px}html[lang=ko] [lang=en],html[lang=en] [lang=ko]{display:none}
 @media(max-width:740px){header,section{grid-template-columns:1fr;gap:28px;padding:42px 0}nav{gap:12px;font-size:13px}canvas{max-width:400px;margin:auto}footer{flex-wrap:wrap}}
+.portrait{display:block;width:min(100%,310px);height:auto;justify-self:center;border-radius:16px;box-shadow:0 0 0 1px #ffffff24,0 14px 38px #0003}#research figure{max-width:265px;margin:16px auto 0}#research canvas{max-width:230px;margin:auto}@media(max-width:740px){.portrait{width:min(75%,245px)}}
 </style>
 <nav><b>✦　T. Yang</b><a href="#research"><span lang="en">Research</span><span lang="ko">연구</span></a><a href="#model"><span lang="en">Spectrum</span><span lang="ko">스펙트럼</span></a><button id="language">한국어</button></nav>
 <main><header><div><small>ASTROPHYSICS　/　KHU</small>
@@ -13,10 +14,10 @@
 <div lang="ko">경희대학교 물리학과 학부연구생<br>KHU MMA · 지도교수 탁동근
 <p>중성자별 병합으로 방출된 물질이 팽창하고 식어 가면서 빛의 스펙트럼이 어떻게 변하는지 연구합니다. 현재는 킬로노바 AT2017gfo를 분석하고 있습니다.</p></div>
 <a href="#research"><span lang="en">Explore my research</span><span lang="ko">연구 소개</span>　↓</a></div>
-<figure><canvas width="1100" height="860" id="art" role="img" aria-label="Conceptual illustration of a neutron star binary"></canvas><figcaption><span lang="en">Binary neutron stars · Concept illustration</span><span lang="ko">쌍중성자성 개념도</span></figcaption></figure></header>
+<img class="portrait" src="taeho.jpg" width="800" height="1000" alt="Taeho Yang beside his kilonova research poster"></header>
 <section id="research"><div><small>01　/　RESEARCH</small><h2>AT2017gfo</h2>
 <p lang="en">Light from different parts of the expanding surface reaches us at the same time even though it was emitted at different times. How does that affect the temperature we infer from a spectrum?</p>
-<p lang="ko">팽창하는 광구의 각 지점에서 서로 다른 시각에 방출된 빛이 관측자에게 동시에 도착합니다. 이 효과는 스펙트럼으로 추정하는 온도에 어떤 영향을 줄까요?</p></div>
+<p lang="ko">팽창하는 광구의 각 지점에서 서로 다른 시각에 방출된 빛이 관측자에게 동시에 도착합니다. 이 효과는 스펙트럼으로 추정하는 온도에 어떤 영향을 줄까요?</p><figure><canvas width="1100" height="860" id="art" role="img" aria-label="Conceptual illustration of a neutron star binary"></canvas><figcaption><span lang="en">Binary neutron stars · Concept illustration</span><span lang="ko">쌍중성자성 개념도</span></figcaption></figure></div>
 <div><article><b>01</b><span lang="en">Relativistic spectral modeling</span><span lang="ko">상대론적 스펙트럼 모델링</span>
 <p lang="en">I account for Doppler shifts and light travel time, comparing calculations in the observer and comoving frames.</p><p lang="ko">도플러 효과와 광행시간 차이를 반영하고 관측자계와 공이동계의 계산을 비교합니다.</p></article>
 <article><b>02</b><span lang="en">Spectral evolution</span><span lang="ko">시간에 따른 스펙트럼 변화</span>
